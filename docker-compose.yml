@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  tradutor-libras:
+    build: .
+    container_name: tradutor_libras_app
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./sinais_png:/app/sinais_png
+    restart: always
